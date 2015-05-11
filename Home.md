@@ -11,4 +11,5 @@ http://qiita.com/yuji0602/items/06f45d9b81ed146da6ac
 
 # For Heroku
 
+https://sleepy-gorge-8251.herokuapp.com/
 heroku config:set MONGOLAB_URI=xxxxxx
